@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "product": "maildesk-desktop-windows",
+  "channel": "stable",
+  "version": "1.0.9",
+  "releasedOn": "2026-12-25",
+  "notes": [
+    "Five display languages and improved settings navigation.",
+    "Rich-text composing and formatted English–Dutch translation.",
+    "Account-specific drafts and recipient-aware Sent synchronization.",
+    "Select multiple sent emails, move them to Trash and see the verified mailbox total."
+  ]
+}
